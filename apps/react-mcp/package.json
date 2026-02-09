@@ -1,11 +1,11 @@
 {
-  "name": "@heroui/react-mcp",
+  "name": "@iflow-mcp/heroui-inc-heroui-mcp",
   "version": "1.0.2",
   "type": "module",
   "description": "MCP server for HeroUI component documentation via Model Context Protocol",
   "main": "dist/stdio.js",
   "bin": {
-    "heroui-react-mcp": "dist/stdio.js"
+    "iflow-mcp-heroui-inc-heroui-mcp": "dist/stdio.js"
   },
   "files": [
     "dist"
